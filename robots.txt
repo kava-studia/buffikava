@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buffikava.vercel.app/sitemap.xml
